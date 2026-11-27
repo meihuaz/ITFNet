@@ -4,9 +4,9 @@
 
 ## 下载
 
-- [完整文件包（ZIP，约 634 MiB）](https://github.com/meihuaz/ITFNet/releases/download/archive-20261127/ITF_paper_minimal_20261127.zip)
-- [SHA-256 校验文件](https://github.com/meihuaz/ITFNet/releases/download/archive-20261127/ITF_paper_minimal_20261127.zip.sha256)
-- [Release 页面](https://github.com/meihuaz/ITFNet/releases/tag/archive-20261127)
+- [完整文件包（ZIP，约 634 MiB）](https://github.com/meihuaz/ITFNet/releases/download/archive-20261127-v2/ITF_paper_minimal_20261127_v2.zip)
+- [SHA-256 校验文件](https://github.com/meihuaz/ITFNet/releases/download/archive-20261127-v2/ITF_paper_minimal_20261127_v2.zip.sha256)
+- [Release 页面](https://github.com/meihuaz/ITFNet/releases/tag/archive-20261127-v2)
 
 解压后先阅读 `README_使用说明.md`、`README_外部数据依赖.md` 和 `论文对应索引.html`。
 
@@ -18,4 +18,4 @@
 
 The release contains the complete local archive. Large original ocean grids and some pressure-diagnostic strip arrays are not included. See the bundled README files for dependencies, verified steps, and known manuscript/configuration differences.
 
-Archive SHA-256: `dfdb12b7b4adf4ee9555cd554f98b6b9cf42d92911e94f5251604f8019a951f8`
+Archive SHA-256: `45524435664e48e4fa4848c9bb21a3decbe5165f72f0acf6382bf08fade61656`
