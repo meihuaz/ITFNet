@@ -1,0 +1,15 @@
+﻿numpy
+pandas
+scipy
+torch
+matplotlib
+scikit-learn
+PyYAML
+xarray
+netCDF4
+gsw
+joblib
+tqdm
+cartopy
+cairosvg
+Pillow

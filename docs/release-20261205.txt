@@ -1,0 +1,4 @@
+Runtime archive: ITF_reproducibility_20261205.zip
+SHA-256: 95f973ff02649dcd8bf60e56e97d0716c8ef5278e58c58ef4f156bde21058bb6
+Files: 2887
+Validation: tools/verify_pipeline.py passed on 2026-12-05. No retraining performed.

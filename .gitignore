@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.aux
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.xdv
+.DS_Store
+
+# Runtime data and generated artifacts are distributed in Releases.
+/dataset/
+/outputs/
+/manuscript/
+/plot/figures/
+/strait_analyses/**/data/
+/strait_analyses/**/figures/
+*.pt
+*.pth
+.env
+.env.*

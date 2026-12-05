@@ -1,0 +1,126 @@
+# Canonical model, screening, and per-passage hyperparameter configurations for ITFNet.
+# Used automatically by train.py, workflows/, and baselines/run_baselines.py.
+
+common:
+  input_window: 60
+  output_window: 1
+  climatology_smooth_window: 15
+  lag_windows: "0:3,3:7,7:14,14:30,30:60"
+  temporal_encoder_type: "lstm"
+  attention_gate_mode: "fixed_binary"
+  time_embedding_dim: 16
+  time_hidden_dim: 32
+  nhead: 4
+  num_layers: 2
+  lr: 0.0003
+  input_dropout: 0.0
+  input_noise_std: 0.01
+  seeds: [2, 4, 7, 11, 42]
+
+screening:
+  candidate_top_k: [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+  min_selection_frequency: 0.6
+  min_gradient_strength: 0.0
+  min_sign_consistency: 0.0
+
+stage1_unmasked_defaults:
+  d_model: 64
+  dim_feedforward: 128
+  dropout: 0.10
+  batch_size: 64
+  epochs: 60
+  weight_decay: 0.0001
+  grad_clip: 1.0
+  huber_beta: 0.50
+
+stage2_masked_defaults:
+  d_model: 64
+  dim_feedforward: 128
+  dropout: 0.10
+  batch_size: 64
+  epochs: 50
+  weight_decay: 0.0001
+  grad_clip: 1.0
+  huber_beta: 0.50
+
+baselines:
+  full_input_epochs: 25
+  history_only_epochs: 30
+  batch_size: 64
+  lr: 0.0003
+  weight_decay: 0.001
+  grad_clip: 0.50
+  huber_beta: 0.50
+
+passages:
+  java:
+    selected_top_k: 60
+    retained_edges: 53
+    mask_yaml: "outputs/topk_sweep/java/top60/stable_edge_mask_round1_java.yaml"
+    unmasked: {}
+    masked: {}
+
+  makassar:
+    selected_top_k: 100
+    retained_edges: 94
+    mask_yaml: "outputs/topk_sweep/makassar/top100/stable_edge_mask_round1_makassar.yaml"
+    unmasked: {}
+    masked: {}
+
+  maluku:
+    selected_top_k: 40
+    retained_edges: 39
+    mask_yaml: "outputs/topk_sweep/maluku/top40/stable_edge_mask_round1_maluku.yaml"
+    unmasked: {}
+    masked: {}
+
+  halmahera:
+    selected_top_k: 100
+    retained_edges: 101
+    mask_yaml: "outputs/topk_sweep/halmahera/top100/stable_edge_mask_round1_halmahera.yaml"
+    unmasked: {}
+    masked: {}
+
+  torres:
+    selected_top_k: 80
+    retained_edges: 75
+    mask_yaml: "outputs/topk_sweep/torres/top80/stable_edge_mask_round1_torres.yaml"
+    unmasked: {}
+    masked: {}
+
+  timor:
+    selected_top_k: 50
+    retained_edges: 42
+    mask_yaml: "outputs/topk_sweep/timor/top50/stable_edge_mask_round1_timor.yaml"
+    unmasked:
+      d_model: 48
+      dim_feedforward: 96
+      dropout: 0.08
+      batch_size: 128
+      epochs: 35
+      weight_decay: 0.0005
+      grad_clip: 0.50
+      huber_beta: 0.45
+    masked: {}
+
+  ombai:
+    selected_top_k: 50
+    retained_edges: 41
+    mask_yaml: "outputs/topk_sweep/ombai/top50/stable_edge_mask_round1_ombai.yaml"
+    unmasked:
+      d_model: 48
+      dim_feedforward: 96
+      dropout: 0.10
+      batch_size: 128
+      epochs: 35
+      weight_decay: 0.0005
+      grad_clip: 0.50
+      huber_beta: 0.35
+    masked: {}
+
+  lombok:
+    selected_top_k: 50
+    retained_edges: 43
+    mask_yaml: "outputs/topk_sweep/lombok/top50/stable_edge_mask_round1_lombok.yaml"
+    unmasked: {}
+    masked: {}
